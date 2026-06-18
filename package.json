@@ -1,0 +1,21 @@
+{
+  "name": "nemotron-app-v5",
+  "version": "5.0.0",
+  "description": "Nemotron App v5",
+  "type": "module",
+  "scripts": {
+    "dev": "node servidor.js",
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android",
+    "android:run": "npx cap run android"
+  },
+  "dependencies": {
+    "@capacitor/android": "latest",
+    "@capacitor/cli": "latest",
+    "@capacitor/core": "latest",
+    "@capacitor/local-notifications": "latest",
+    "cors": "latest",
+    "express": "latest"
+  }
+}
